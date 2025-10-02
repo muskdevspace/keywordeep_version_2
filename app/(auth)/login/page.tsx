@@ -141,7 +141,7 @@ export default function LoginPage() {
       </CardContent>
       <CardFooter className="flex flex-col space-y-4">
         <div className="text-center text-sm">
-          Don&apos;t have an account?{" "}
+          have an account?{" "}
           <Link href="/register" className="text-primary underline underline-offset-4">
             Sign up
           </Link>
