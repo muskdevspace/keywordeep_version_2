@@ -12,7 +12,7 @@
 
 **Modern SEO Intelligence Platform for Data-Driven Teams**
 
-[🚀 Live Demo](https://keywordeep.vercel.app) • [📖 Documentation](./docs) • [🐛 Report Bug](https://github.com/yourusername/keywordeep/issues) • [✨ Request Feature](https://github.com/yourusername/keywordeep/issues)
+[🚀 Live Demo](https://keywordeep.vercel.app) 
 
 </div>
 
