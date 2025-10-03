@@ -351,6 +351,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Built with ❤️ by the Keywordeep Team**
 
-[Website](https://keywordeep.com) • [Twitter](https://twitter.com/keywordeep) • [LinkedIn](https://linkedin.com/company/keywordeep)
+[Website](https://keywordeep.com) • [Twitter](https://twitter.com/keywordeep)
 
 </div>
