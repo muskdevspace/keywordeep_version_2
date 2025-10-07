@@ -211,27 +211,26 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* CTA Section */}
-      <section className="py-20 bg-primary text-primary-foreground">
-        <div className="container px-4 md:px-6 mx-auto text-center">
-          <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4">
-            Ready to transform your SEO strategy?
-          </h2>
-          <p className="text-lg mb-8 max-w-2xl mx-auto opacity-90">
-            Join thousands of teams who trust Keywordeep for their SEO intelligence needs.
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <Button size="lg" variant="secondary" asChild>
-              <Link href="/register">
-                Start free trial
-                <ArrowRight className="ml-2 h-4 w-4" />
-              </Link>
-            </Button>
-              </Link>
-            </Button>
-          </div>
-        </div>
-      </section>
+{/* CTA Section */}
+<section className="py-20 bg-primary text-primary-foreground">
+  <div className="container px-4 md:px-6 mx-auto text-center">
+    <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4">
+      Ready to transform your SEO strategy?
+    </h2>
+    <p className="text-lg mb-8 max-w-2xl mx-auto opacity-90">
+      Join thousands of teams who trust Keywordeep for their SEO intelligence needs.
+    </p>
+    <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <Button size="lg" variant="secondary" asChild>
+        <Link href="/register">
+          Start free trial
+          <ArrowRight className="ml-2 h-4 w-4" />
+        </Link>
+      </Button>
+    </div>
+  </div>
+</section>
+
     </div>
   );
 }
