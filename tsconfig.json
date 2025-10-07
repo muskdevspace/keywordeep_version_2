@@ -26,8 +26,3 @@
   "exclude": ["node_modules"]
 }
 
-{
-  "compilerOptions": {
-    "jsx": "preserve"
-  }
-}
